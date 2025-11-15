@@ -1,0 +1,136 @@
+IceNet Fleet Management System
+Copyright (c) 2024-2025 Northern Plains IT, LLC and OnyxVZ, LLC
+
+This software contains code from several open source projects.
+We are grateful to these projects and their contributors.
+
+================================================================================
+THIRD-PARTY COMPONENTS
+================================================================================
+
+Backend Dependencies (Python):
+-------------------------------
+
+FastAPI
+- Copyright (c) 2018 Sebastián Ramírez
+- License: MIT
+- https://github.com/tiangolo/fastapi
+
+SQLAlchemy
+- Copyright (c) 2005-2024 Michael Bayer and contributors
+- License: MIT
+- https://www.sqlalchemy.org/
+
+Pydantic
+- Copyright (c) 2017 Samuel Colvin and contributors
+- License: MIT
+- https://github.com/pydantic/pydantic
+
+Uvicorn
+- Copyright (c) 2017-present Tom Christie
+- License: BSD-3-Clause
+- https://github.com/encode/uvicorn
+
+Alembic
+- Copyright (c) 2009-2024 Michael Bayer
+- License: MIT
+- https://github.com/sqlalchemy/alembic
+
+Frontend Dependencies (JavaScript/TypeScript):
+-----------------------------------------------
+
+React
+- Copyright (c) Meta Platforms, Inc. and affiliates
+- License: MIT
+- https://react.dev/
+
+TypeScript
+- Copyright (c) Microsoft Corporation
+- License: Apache-2.0
+- https://www.typescriptlang.org/
+
+Vite
+- Copyright (c) 2019-present Evan You and Vite contributors
+- License: MIT
+- https://vitejs.dev/
+
+TailwindCSS
+- Copyright (c) Tailwind Labs, Inc.
+- License: MIT
+- https://tailwindcss.com/
+
+Radix UI / shadcn/ui
+- Copyright (c) 2022 WorkOS
+- License: MIT
+- https://ui.shadcn.com/
+
+React Query (TanStack Query)
+- Copyright (c) 2019-present Tanner Linsley
+- License: MIT
+- https://tanstack.com/query/
+
+React Router
+- Copyright (c) Remix Software Inc.
+- License: MIT
+- https://reactrouter.com/
+
+Recharts
+- Copyright (c) 2015-2024 Recharts Group
+- License: MIT
+- https://recharts.org/
+
+Zod
+- Copyright (c) 2020 Colin McDonnell
+- License: MIT
+- https://github.com/colinhacks/zod
+
+Lucide Icons
+- Copyright (c) 2020 Lucide Contributors
+- License: ISC
+- https://lucide.dev/
+
+================================================================================
+COMPLETE DEPENDENCY LIST
+================================================================================
+
+For a complete and up-to-date list of all dependencies and their licenses:
+
+Backend: See backend/requirements.txt
+Frontend: See frontend/package.json
+
+You can generate a complete license report using:
+
+Backend (Python):
+  pip-licenses --format=markdown --output-file=licenses.md
+
+Frontend (Node.js):
+  npx license-checker --summary
+  npx license-checker --json > licenses.json
+
+================================================================================
+LICENSE COMPLIANCE
+================================================================================
+
+Users of this software must comply with all applicable third-party licenses.
+The inclusion of MIT, BSD, Apache, and ISC licensed components does not
+affect the dual licensing model of the IceNet Fleet Management System itself.
+
+For the terms governing your use of the IceNet Fleet Management System,
+please refer to the LICENSE file.
+
+================================================================================
+ATTRIBUTION REQUIREMENTS
+================================================================================
+
+When distributing or modifying this software, you must:
+
+1. Retain this NOTICE file
+2. Retain all copyright notices from source files
+3. Include the LICENSE file
+4. Clearly indicate any modifications made to the original software
+5. Comply with attribution requirements of all third-party components
+
+================================================================================
+
+For questions about licensing or attribution:
+Contact Northern Plains IT, LLC and OnyxVZ, LLC

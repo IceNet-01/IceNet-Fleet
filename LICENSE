@@ -1,0 +1,147 @@
+IceNet Fleet Management System License
+Copyright (c) 2024-2025 Northern Plains IT, LLC and OnyxVZ, LLC
+All rights reserved.
+
+Version 1.0 - Updated November 14, 2025
+
+================================================================================
+DUAL LICENSING MODEL
+================================================================================
+
+This software is available under two licensing options:
+
+1. NON-COMMERCIAL LICENSE (Free)
+2. COMMERCIAL LICENSE (Paid)
+
+================================================================================
+NON-COMMERCIAL LICENSE
+================================================================================
+
+Permission is hereby granted, free of charge, to any person or organization
+obtaining a copy of this software and associated documentation files (the
+"Software"), to use, copy, modify, and distribute the Software for
+NON-COMMERCIAL purposes only, subject to the following conditions:
+
+PERMITTED USES:
+- Personal use
+- Educational use
+- Research and academic use
+- Non-profit organization use
+- Evaluation and testing purposes
+
+CONDITIONS:
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. You may NOT use the Software for any commercial purpose without obtaining
+   a separate Commercial License from Northern Plains IT, LLC and OnyxVZ, LLC.
+
+3. Modifications to the Software must also be distributed under this
+   Non-Commercial License and may not be used for commercial purposes.
+
+4. You must retain all copyright, patent, trademark, and attribution notices
+   from the source code.
+
+RESTRICTIONS:
+- You may NOT sell, rent, lease, or otherwise commercialize the Software or
+  any derivative works.
+- You may NOT use the Software in any revenue-generating activity or service.
+- You may NOT incorporate the Software into a commercial product.
+- You may NOT use the Software in any for-profit business operation.
+
+================================================================================
+COMMERCIAL LICENSE
+================================================================================
+
+If you wish to use this Software for commercial purposes, including but not
+limited to:
+- Use in a for-profit business or organization
+- Revenue-generating products or services
+- Commercial distribution or resale
+- Integration into commercial products
+- Provision of paid services using the Software
+
+You MUST obtain a separate Commercial License.
+
+For Commercial License inquiries, please contact:
+- Northern Plains IT, LLC
+- OnyxVZ, LLC
+
+================================================================================
+THIRD-PARTY DEPENDENCIES
+================================================================================
+
+This Software may include or depend upon third-party libraries and components
+that are subject to their own license terms. Notable dependencies include:
+
+Backend:
+- FastAPI (MIT License)
+- SQLAlchemy (MIT License)
+- Pydantic (MIT License)
+- Other Python packages as listed in requirements.txt
+
+Frontend:
+- React (MIT License)
+- TypeScript (Apache-2.0 License)
+- TailwindCSS (MIT License)
+- Other npm packages as listed in package.json
+
+Users of this Software must comply with all applicable third-party license
+terms. See the NOTICE file for complete third-party attribution.
+
+================================================================================
+DISCLAIMER OF WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+LIMITATION OF LIABILITY
+================================================================================
+
+IN NO EVENT SHALL NORTHERN PLAINS IT, LLC, ONYXVZ, LLC, OR THEIR RESPECTIVE
+OFFICERS, DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+================================================================================
+INTELLECTUAL PROPERTY
+================================================================================
+
+Northern Plains IT, LLC and OnyxVZ, LLC retain all right, title, and interest
+in and to the Software, including all intellectual property rights therein.
+This license does not grant you any ownership rights to the Software; it
+grants only a limited right to use the Software under the terms specified
+above.
+
+================================================================================
+TERMINATION
+================================================================================
+
+This license is effective until terminated. Your rights under this license
+will terminate automatically without notice if you fail to comply with any
+of its terms. Upon termination, you must destroy all copies of the Software
+in your possession.
+
+================================================================================
+GOVERNING LAW
+================================================================================
+
+This license shall be governed by and construed in accordance with the laws
+of the United States and the state in which Northern Plains IT, LLC is
+registered, without regard to its conflict of law provisions.
+
+================================================================================
+
+For questions about this license, please contact:
+Northern Plains IT, LLC and OnyxVZ, LLC
